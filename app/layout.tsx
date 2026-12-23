@@ -7,9 +7,9 @@ import './globals.css'
 const outfit = Outfit({ subsets: ['latin'], variable: '--font-outfit' })
 
 export const metadata: Metadata = {
-  title: 'MarkeSys | Tu director de marketing con IA',
+  title: 'MarkeSys | Dirección estratégica para pymes',
   description:
-    'MarkeSys te dice hacia dónde llevar tu marca y cómo te encuentran hoy en IA, Google y redes.',
+    'Ordena los datos de tu empresa, te muestra los caminos posibles y arma un plan para avanzar por el que elijas.',
 }
 
 export const viewport: Viewport = {
